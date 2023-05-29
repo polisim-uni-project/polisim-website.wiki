@@ -17,4 +17,7 @@ You can find the story [here]({link}).
 
 ### 💥 Problems:
 *{problem description}*
+
+---
+
 ###### template ends
