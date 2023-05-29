@@ -24,3 +24,5 @@ Now everyone can quickly create new stories by following the instructions in the
 
 ### 💥 Problems:
 Githubs *Project* feature seems perfect for our case. The only unsatisfaction is coming from the fact that you can't create a Wiki for an entire organization but only for a repository. Therefore we put our Wiki inside the website repository even though it's used for the entire project, not just the web development. Also setting up custom tags for the Kanban is a little bit tricky and unclear. First we weren't sure if it is possible but we figured it out in the end.
+
+---
