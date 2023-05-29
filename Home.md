@@ -4,7 +4,7 @@ When creating a new Sprint review, please use this a template:
 ---
 
 ###### template begins:
-## Story n - "set up a GitHub organization and Kanban board":
+## Story n - "*{title of story}*":
 
 ### 👤 Assigned:
 *{name}*
