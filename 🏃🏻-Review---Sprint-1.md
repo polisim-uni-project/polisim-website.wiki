@@ -55,3 +55,19 @@ You can access the website here: polisim-website.vercel.app
 We didn't encounter any deployment issues. The only thing we should consider is taking the website offline if we know that there aren't any important demos soon, since running the website for no reason wastes computational resources. Even though it is free for us, it's still wasted energy. We haven't done so since there isn't a "stop/pause deployment" button in Vercel. We would have to remove the deployment and set it up when we need it again.
 
 ---
+
+### Story 3 - "Set up a new figma space for documenting results and progress":
+
+#### 👤 Assigned:
+Markus
+
+#### 🔗 Link:
+You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=29402114).
+
+#### 💡 Solution description:
+For having a collaboration space to share ideas, we chose to setup a new figma board. I chose to use the design from the first semester to deliver a coherent appearence. The remaining dates were defined to give an overview on what to do in the next weeks.
+
+#### 💥 Problems:
+Till now, not everything is planned out till the end, therefore I created another issue to fill the remaining weeks with goals and tasks. Additionally the scrum process migrated from figma to github so figma will probably be now our main working platform, which brings the question to what extend figma will be used. We shouldn't do the same work on two different platforms.
+
+---
