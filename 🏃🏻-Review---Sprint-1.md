@@ -8,7 +8,7 @@ Markus
 ### Story 1 - "set up a GitHub organization and Kanban board":
 
 #### 👤 Assigned:
-Theo
+Theodor
 
 #### 🔗 Link:
 You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2?pane=issue&itemId=28917407).
@@ -37,7 +37,7 @@ Githubs *Project* feature seems perfect for our case. The only unsatisfaction is
 ### Story 2 - "deploy website on Vercel":
 
 #### 👤 Assigned:
-Theo
+Theodor
 
 #### 🔗 Link:
 You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2?pane=issue&itemId=28917407&pane=issue&itemId=28922313).
@@ -92,5 +92,28 @@ We expect to have the following next sprints:
 
 #### 💥 Problems:
 Not all required deliverables are written out in detail or specified as a story. Additionally, new ones will constantly be added and even the rough structure may change
+
+---
+
+### Story 5 - "Create overview use-case diagrams":
+
+#### 👤 Assigned:
+Theodor
+
+#### 🔗 Link:
+You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=29968761).
+
+#### 💡 Solution description:
+In order to get an overview over the most important use-cases we created two use-case diagrams using PlantUML.
+The first diagram maps the process from buying to setting up the Polisim product. You can find the PlantUML code [here](https://github.com/polisim-uni-project/polisim-business/blob/main/diagrams/setup-use-cases.puml).
+<img src="https://github.com/polisim-uni-project/polisim-business/blob/main/diagrams/images/setup-use-cases.png?raw=true" width="750">
+
+The second diagram maps the process of running a simulation. You can find the PlantUML code [here](https://github.com/polisim-uni-project/polisim-business/blob/main/diagrams/running-simulation-use-cases.puml).
+<img src="https://github.com/polisim-uni-project/polisim-business/blob/main/diagrams/images/running-simulation-use-cases.png?raw=true" width="750">
+
+As you can see we used this opportunity to create a new repository called [polisim-buissness](https://github.com/polisim-uni-project/polisim-business) to gather all our diagrams and buissness related artifacts.
+
+#### 💥 Problems:
+As for now, we couldn't find a way to directly render PlantUML inside Githubs Markdown. Therefore everytime we change something in the code we have to recreate and export the diagram images. It's also hard to find the sweetspot between useful and too complex diagrams. But we think that they provide a good foundation and overview for our buissness map and technology roadmap which is yet to come.
 
 ---
