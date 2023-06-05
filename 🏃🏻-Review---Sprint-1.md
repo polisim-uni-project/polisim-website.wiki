@@ -71,3 +71,26 @@ For having a collaboration space to share ideas, we chose to setup a new figma b
 Till now, not everything is planned out till the end, therefore I created another issue to fill the remaining weeks with goals and tasks. Additionally the scrum process migrated from figma to github so figma will probably be now our main working platform, which brings the question to what extend figma will be used. We shouldn't do the same work on two different platforms.
 
 ---
+
+### Story 4 - "Create a rough timeplan for the projects 2. phase":
+
+#### 👤 Assigned:
+Markus
+
+#### 🔗 Link:
+You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=29401864).
+
+#### 💡 Solution description:
+To have a rough estimate on the tasks, we have to deliver in the given timeframe, I created a roadmap with the tasks on hand. This will be useful for our sprint planning and project overview.
+
+We expect to have the following next sprints:
+
+- Sprint 2 - Finalize Use-Cases
+- Sprint 3 - Business-Mapping
+- Sprint 4 - Technology Roadmap & Planning
+- Sprint 5 - Presentation Prep
+
+#### 💥 Problems:
+Not all required deliverables are written out in detail or specified as a story. Additionally, new ones will constantly be added and even the rough structure may change
+
+---
