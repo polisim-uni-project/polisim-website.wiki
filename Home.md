@@ -4,18 +4,18 @@ When creating a new Sprint review, please use this a template:
 ---
 
 ###### template begins:
-## Story n - "*{title of story}*":
+### Story n - "*{title of story}*":
 
-### 👤 Assigned:
+#### 👤 Assigned:
 *{name}*
 
-### 🔗 Link:
+#### 🔗 Link:
 You can find the story [here]({link}).
 
-### 💡 Solution description:
+#### 💡 Solution description:
 *{solution description}*
 
-### 💥 Problems:
+#### 💥 Problems:
 *{problem description}*
 
 ---
