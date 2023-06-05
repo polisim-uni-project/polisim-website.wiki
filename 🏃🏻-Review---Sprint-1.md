@@ -1,12 +1,19 @@
-## Story 1 - "set up a GitHub organization and Kanban board":
+## 👑 Scrum Master:
+Markus
 
-### 👤 Assigned:
+## ⏰ Time intervall:
+23.05.2023 - 05.06.2023
+
+## 🎟️ Stories:
+### Story 1 - "set up a GitHub organization and Kanban board":
+
+#### 👤 Assigned:
 Theo
 
-### 🔗 Link:
+#### 🔗 Link:
 You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2?pane=issue&itemId=28917407).
 
-### 💡 Solution description:
+#### 💡 Solution description:
 Our first approach for creating a Kanban board to track our Scrum progress was using a template in Figma, see below:
 <img src="https://github.com/polisim-uni-project/polisim-website/assets/25230234/06dc3bab-6992-4b2e-9d6c-96c2fcb40361" width="750">
 
@@ -27,15 +34,15 @@ Githubs *Project* feature seems perfect for our case. The only unsatisfaction is
 
 ---
 
-## Story 2 - "deploy website on Vercel":
+### Story 2 - "deploy website on Vercel":
 
-### 👤 Assigned:
+#### 👤 Assigned:
 Theo
 
-### 🔗 Link:
+#### 🔗 Link:
 You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2?pane=issue&itemId=28917407&pane=issue&itemId=28922313).
 
-### 💡 Solution description:
+#### 💡 Solution description:
 Even though the website is not finished yet we needed a way to access the current state from anywhere for demos. Therefore we decided to find a simple and free-of-cost way. We tried Vercel. To deploy a simple website there you just have to:
 - log in with your Github account
 - give read permission for the repository holding the website and select it
@@ -44,7 +51,7 @@ Even though the website is not finished yet we needed a way to access the curren
 It was so simple that we won't look for another solution (at the moment).
 You can access the website here: polisim-website.vercel.app
 
-### 💥 Problems:
+#### 💥 Problems:
 We didn't encounter any deployment issues. The only thing we should consider is taking the website offline if we know that there aren't any important demos soon, since running the website for no reason wastes computational resources. Even though it is free for us, it's still wasted energy. We haven't done so since there isn't a "stop/pause deployment" button in Vercel. We would have to remove the deployment and set it up when we need it again.
 
 ---
