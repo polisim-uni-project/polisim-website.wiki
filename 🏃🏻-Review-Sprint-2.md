@@ -48,7 +48,7 @@ The "registration" and "wrap-up" room could be redundant because there is not mu
 
 ---
 
-### Story 2 - create activity diagram for simulation use case":
+### Story 3 - create activity diagram for simulation use case":
 
 #### 👤 Assigned:
 Markus
@@ -65,3 +65,5 @@ To further flesh out how the simulation process looks like (from registration to
 
 ### 💥 Problems:
 It's difficult to decide how detailed the diagram should be.
+
+---
