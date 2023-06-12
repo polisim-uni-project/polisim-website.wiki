@@ -45,3 +45,23 @@ The persons and the rooms should be low-poly for a nice and minimalistic look. T
 
 ### 💥 Problems:
 The "registration" and "wrap-up" room could be redundant because there is not much happening there.
+
+---
+
+### Story 2 - create activity diagram for simulation use case":
+
+#### 👤 Assigned:
+Markus
+
+#### 🔗 Link:
+You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=30567309).
+
+#### 💡 Solution description:
+To further flesh out how the simulation process looks like (from registration to wrap-up) we created a activity diagram from the use-case diagram of the last sprint.
+<details>
+    <summary>toggle to see diagram</summary>
+    <img src="https://github.com/polisim-uni-project/polisim-website/assets/25230234/76e6cc55-2bd9-41d1-b6fa-333e9c4972f3" width="750">
+</details>
+
+### 💥 Problems:
+It's difficult to decide how detailed the diagram should be.
