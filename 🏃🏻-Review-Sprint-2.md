@@ -28,3 +28,20 @@ We didn't really understand what the end goal was and what we had to do.
 Also, we favor the first MVP idea but it's also the hardest and most difficult to implement.
 
 ---
+
+### Story 2 - "design isometric rooms for MVP":
+
+#### 👤 Assigned:
+Theodor
+
+#### 🔗 Link:
+You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=30558529).
+
+#### 💡 Solution description:
+For our MVP we decided to create animated 3D isometric rooms our website which display the simulation process. We will probably go with four rooms, each for one of the following steps: registration, preparation, simulation, wrap-up. Here is a sketch:
+<img src="https://github.com/polisim-uni-project/polisim-website/assets/25230234/46a1f9de-6ee6-4f05-859d-a931fb0511e0" width="750">
+
+The persons and the rooms should be low-poly for a nice and minimalistic look. The only colors should be white (shaded) with blue and red glows.
+
+### 💥 Problems:
+The "registration" and "wrap-up" room could be redundant because there is not much happening there.
