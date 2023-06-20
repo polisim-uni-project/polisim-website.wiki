@@ -80,9 +80,7 @@ You can find the story [here](https://github.com/orgs/polisim-uni-project/projec
 
 <details>
     <summary>toggle to see requirements</summary>
-    <img src="
-<img width="2238" alt="Gruppe 8_Seite_11" src="https://github.com/polisim-uni-project/polisim-website/assets/115954837/6c2c503b-dba4-4572-8ac4-5218bf09f53e">
-" width="750">
+test
 </details>
 
 ### 💥 Problems:
