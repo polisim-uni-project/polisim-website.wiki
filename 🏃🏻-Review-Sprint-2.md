@@ -67,3 +67,17 @@ To further flesh out how the simulation process looks like (from registration to
 It's difficult to decide how detailed the diagram should be.
 
 ---
+
+### Story 4 - describe functional and non-functional use cases:
+
+#### 👤 Assigned:
+Linus
+
+#### 🔗 Link:
+You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=30055434).
+
+#### 💡 Solution description:
+
+
+### 💥 Problems:
+
