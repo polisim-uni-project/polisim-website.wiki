@@ -1,7 +1,7 @@
 ## 👑 Scrum Master:
-Theodor
+Linus
 
 ## ⏰ Time intervall:
-05.05.2023 - 13.06.2023
+20.06.2023 - 26.06.2023
 
 ## 🎟️ Stories:
