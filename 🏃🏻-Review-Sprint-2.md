@@ -78,7 +78,7 @@ You can find the story [here](https://github.com/orgs/polisim-uni-project/projec
 
 #### 💡 Solution description:
 <details>
-    <summary>toggle to see diagram</summary>
+    <summary>toggle to see requirements</summary>
     <img src="https://github.com/polisim-uni-project/polisim-website/assets/115954837/845c2661-71bc-4a6a-93b4-4e518c65ceb6" width="750">
 </details>
 
