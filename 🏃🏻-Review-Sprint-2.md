@@ -68,7 +68,7 @@ It's difficult to decide how detailed the diagram should be.
 
 ---
 
-### Story 4 - describe functional and non-functional use cases:
+### Story 4 - describe functional and non-functional requirements:
 
 #### 👤 Assigned:
 Linus
@@ -77,6 +77,7 @@ Linus
 You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=30055434).
 
 #### 💡 Solution description:
+
 <details>
     <summary>toggle to see requirements</summary>
     <img src="https://github.com/polisim-uni-project/polisim-website/assets/115954837/845c2661-71bc-4a6a-93b4-4e518c65ceb6" width="750">
