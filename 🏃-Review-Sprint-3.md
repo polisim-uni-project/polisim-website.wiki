@@ -35,6 +35,8 @@ Theodor
 You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=31677860).
 
 #### 💡 Solution description:
+As part of our prototype we started creating UI designs for different parts of our product. One of them is the dashboard which a simulation supervisor would use. Here is the result:
+![dashboard](https://github.com/polisim-uni-project/polisim-website/assets/25230234/5fbb2daf-f61a-4f70-a3d7-bea9605d3c9c)
 
 
 ### 💥 Problems:
