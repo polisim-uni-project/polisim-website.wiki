@@ -35,7 +35,9 @@ You can find the story [here](https://github.com/orgs/polisim-uni-project/projec
 
 #### 💡 Solution description:
 As part of our prototype we started creating UI designs for different parts of our product. One of them is the dashboard which a simulation supervisor would use. Here is the result:
-![dashboard](https://github.com/polisim-uni-project/polisim-website/assets/25230234/5fbb2daf-f61a-4f70-a3d7-bea9605d3c9c)
+
+![dashboard](https://github.com/polisim-uni-project/polisim-website/assets/25230234/391e59a3-2e98-429c-b52f-6c062622f297)
+
 The dashboard has a "Bento"-like layout and consists of fifve main parts:
 1. The left sidebar for general information.
 2. The status box with information about the current simulation.ä
