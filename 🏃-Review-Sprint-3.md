@@ -17,12 +17,11 @@ You can find the story [here](https://github.com/orgs/polisim-uni-project/projec
 #### 💡 Solution description:
 <details>
     <summary>toggle to see requirements</summary>
-    <img src="
-https://github.com/polisim-uni-project/polisim-website/assets/115954837/1294b08e-ff33-4e7f-bc5e-1c973c190d2d" width="750">
+    <img src="https://github.com/polisim-uni-project/polisim-website/assets/115954837/1294b08e-ff33-4e7f-bc5e-1c973c190d2d" width="750">
 </details>
 
 ### 💥 Problems:
--
+
 
 ---
 
@@ -37,7 +36,12 @@ You can find the story [here](https://github.com/orgs/polisim-uni-project/projec
 #### 💡 Solution description:
 As part of our prototype we started creating UI designs for different parts of our product. One of them is the dashboard which a simulation supervisor would use. Here is the result:
 ![dashboard](https://github.com/polisim-uni-project/polisim-website/assets/25230234/5fbb2daf-f61a-4f70-a3d7-bea9605d3c9c)
-
+The dashboard has a "Bento"-like layout and consists of fifve main parts:
+1. The left sidebar for general information.
+2. The status box with information about the current simulation.ä
+3. The console for interacting live with the simulated world.
+4. A live feed of the simulation.
+5. Important plots of measurements of the operating officer.
 
 ### 💥 Problems:
--
+Designing the dashboard was challenging since there a so many options of what to put into it. It is safe to say that we probably missed some important parts or that there was simply no room for them. Realisticly, there would be an entire frame just for plots since four a not enough. But for a demo and prototype it displays nicely how the dashboard should work.
