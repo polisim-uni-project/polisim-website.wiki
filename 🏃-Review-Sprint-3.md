@@ -22,3 +22,20 @@ https://github.com/polisim-uni-project/polisim-website/assets/115954837/1294b08e
 </details>
 
 ### 💥 Problems:
+-
+
+---
+
+### Story 2 - prototype superviser dashboard in figma:
+
+#### 👤 Assigned:
+Theodor
+
+#### 🔗 Link:
+You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=31677860).
+
+#### 💡 Solution description:
+
+
+### 💥 Problems:
+-
