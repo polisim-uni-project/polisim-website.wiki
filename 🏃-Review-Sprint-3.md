@@ -40,13 +40,13 @@ As part of our prototype we started creating UI designs for different parts of o
 
 The dashboard has a "Bento"-like layout and consists of five main parts:
 1. The left sidebar for general information.
-2. The status box with information about the current simulation.ä
+2. The status box with information about the current simulation.
 3. The console for interacting live with the simulated world.
 4. A live feed of the simulation.
 5. Important plots of measurements of the operating officer.
 
 ### 💥 Problems:
-Designing the dashboard was challenging since there a so many options of what to put into it. It is safe to say that we probably missed some important parts or that there was simply no room for them. Realisticly, there would be an entire frame just for plots since four a not enough. But for a demo and prototype it displays nicely how the dashboard should work.
+Designing the dashboard was challenging since there are so many options of what to put into it. It is safe to say that we probably missed some important parts or that there was simply no room for them. Realisticly, there would be an entire frame just for plots since four are not enough. But for a demo and prototype it displays nicely how the dashboard should work.
 
 ---
 
