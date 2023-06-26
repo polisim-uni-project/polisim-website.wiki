@@ -71,4 +71,4 @@ The company is divided into the following parts:
 5. Accounting & Legal
 
 ### 💥 Problems:
-The concrete demands for each company resort are probably not very accurate. We may also oversee some crucial parts or on the other hand overthink some parts of the company.
+The concrete demands for each company resort are probably not very accurate. We may also oversee some crucial parts or on the other hand overthink some parts of the company. Especially dealing with hardware could be a huge dirctraction / money grave, since setting up and providing support for the training environment beside developing software, could be pretty time and resource intensive. So as a small startup, we may need a partner to help us.
