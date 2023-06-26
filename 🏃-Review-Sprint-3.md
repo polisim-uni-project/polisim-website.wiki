@@ -81,7 +81,7 @@ The concrete demands for each company resort are probably not very accurate. We 
 Nils
 
 #### 🔗 Link:
-You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2?pane=issue&itemId=29403997).
+You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=31780290).
 
 #### 💡 Solution description:
 To get an idea of how the Polisim software might look later on, a prototype with the most important options was created. The clickable prototype reproduces a possible process to generate an operation:
