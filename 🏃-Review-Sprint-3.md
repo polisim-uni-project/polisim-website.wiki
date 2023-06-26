@@ -21,7 +21,7 @@ You can find the story [here](https://github.com/orgs/polisim-uni-project/projec
 </details>
 
 ### 💥 Problems:
-
+You can never know all technologies needed until you start building. This makes the requirements a little bit superficial.
 
 ---
 
