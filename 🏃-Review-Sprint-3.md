@@ -15,12 +15,29 @@ Linus
 You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=31299302).
 
 #### 💡 Solution description:
+
+Bei der Analyse der Anforderungen haben wir verschiedene Technologien identifiziert, die für die Entwicklung des POLISIM-Systems notwendig sind.
+Virtual Reality (VR) Technologie ermöglicht es den Beamten und Vorgesetzten, in eine immersivere und realistischere Umgebung einzutauchen. Mit VR-Headsets und Controllern können sie interaktive Trainingssimulationen durchführen und reale Einsatzsituationen simulieren.
+
+Die Verwendung von Künstlicher Intelligenz (KI) zur Erstellung von Szenarien ermöglicht die Generierung vielfältiger und anspruchsvoller Übungen. KI-Algorithmen analysieren Inputs wie Beschreibungen, Bodycam-Aufnahmen und Einsatzberichte, um realistische und dynamische Szenarien zu generieren, die den spezifischen Anforderungen entsprechen.
+
+Eine Simulations-Engine oder ein Framework bildet das Herzstück des POLISIM-Systems. Es stellt die notwendige Infrastruktur bereit, um Szenarien auszuführen, Benutzerinteraktionen zu ermöglichen und Daten zu protokollieren. Durch die Integration einer Simulations-Engine können wir die Effizienz und Leistung des Systems optimieren.
+
+Datenanalyse- und Visualisierungswerkzeuge sind entscheidend, um die gesammelten Daten zu analysieren und zu visualisieren. Diese Tools ermöglichen Ausbildern und Betreuern, Erkenntnisse aus den Trainingseinheiten zu gewinnen und Verbesserungspotenziale zu identifizieren. Die Analyse der Vitalwerte, Emotionen, Verhaltensweisen und Simulationsparameter der Benutzer unterstützt die Optimierung des Trainingsprozesses.
+
+Die physische Simulationsumgebung erfordert spezifische Hardware wie Schulungsräume, VR-Headsets und Bewegungsverfolgungsgeräte. Die richtige Auswahl und Einrichtung dieser Hardware gewährleistet eine optimale Teilnahme der Beamten und Vorgesetzten an den Trainingssimulationen.
+
+Netzwerk- und Cloud-Infrastruktur spielen eine zentrale Rolle, um eine nahtlose Kommunikation, Datenspeicherung und den Zugriff auf das POLISIM-System zu ermöglichen. Eine stabile und sichere Netzwerkverbindung sowie die Integration einer Cloud-Infrastruktur ermöglichen Echtzeit-Interaktionen, Datenverwaltung und Fernzugriff auf das System.
+
 <details>
     <summary>toggle to see requirements</summary>
     <img src="https://github.com/polisim-uni-project/polisim-website/assets/115954837/1294b08e-ff33-4e7f-bc5e-1c973c190d2d" width="750">
 </details>
 
 ### 💥 Problems:
+
+Bei der Umsetzung der Lösung können mögliche Probleme auftreten. Die Entwicklung von realistischen und anspruchsvollen Trainingsszenarien durch KI erfordert fortgeschrittene Algorithmen und eine umfangreiche Datenbank. Es ist auch wichtig, die Sicherheit und den Schutz der gespeicherten Daten zu gewährleisten, insbesondere bei sensiblen Informationen von Polizeibeamten. Die Integration verschiedener Technologien wie VR-Headsets und Bewegungsverfolgungsgeräte kann ebenfalls Herausforderungen mit sich bringen, da sie kompatibel und benutzerfreundlich sein müssen. Schließlich ist die Skalierbarkeit des Systems ein wichtiger Aspekt, um mit einer wachsenden Anzahl von Teilnehmern und Simulationen umgehen zu können.
+
 You can never know all technologies needed until you start building. This makes the requirements a little bit superficial.
 
 ---
