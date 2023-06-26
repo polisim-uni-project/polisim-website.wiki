@@ -78,12 +78,20 @@ You can find the story [here](https://github.com/orgs/polisim-uni-project/projec
 
 #### 💡 Solution description:
 
+Unser fiktives Start-up hat sich zum Ziel gesetzt, ein simulationsbasiertes Polizeitraining durch KI-generierte Szenarien anzubieten, um die Einsatzsituationen zu verbessern. In der Anforderungsanalyse haben wir die funktionalen und nicht-funktionalen Anforderungen detailliert betrachtet, um eine umfassende Lösung zu entwickeln.
+
+Bei den funktionalen Anforderungen haben wir darauf geachtet, dass das System die gesamte Prozesskette abdeckt, angefangen von der Kontaktaufnahme mit dem Vertriebsteam (UC1 - "contact sales") bis hin zur Registrierung der Polizeibeamten für Simulationen (UC12 - "register for simulation") und dem Abschluss der Simulation (UC29 - "register attendance ending"). Zudem haben wir Funktionen wie die Auswahl von Angeboten (UC2 - "choose offer"), den Kauf des Produkts (UC3 - "buy product") und das Festlegen von Simulationsterminen (UC14 - "set simulation date") integriert.
+
+Für die nicht-funktionalen Anforderungen haben wir die "should-requirements" und "may-requirements" berücksichtigt. Unsere Lösung legt großen Wert auf Benutzerfreundlichkeit und bietet eine intuitive Benutzeroberfläche. Die POLISIM-Software wurde sorgfältig entwickelt, um Stabilität und Zuverlässigkeit sicherzustellen. Um reibungslose Simulationen zu gewährleisten, bietet das System eine hohe Leistungsfähigkeit für Echtzeit-Interaktionen. Die Sicherheit der gespeicherten Daten und der Zugriff auf die Simulationen sind ebenfalls gewährleistet. Unsere Lösung bietet Flexibilität bei der Erstellung und Anpassung verschiedener Szenarien und stellt umfassende Dokumentation und Schulungsmaterialien zur Verfügung, um die Benutzer effektiv zu unterstützen. Darüber hinaus ist das System leicht zu warten und aufrüstbar, um Ausfallzeiten zu minimieren.
+
 <details>
     <summary>toggle to see requirements</summary>
     <img src="https://github.com/polisim-uni-project/polisim-website/assets/115954837/845c2661-71bc-4a6a-93b4-4e518c65ceb6" width="750">
 </details>
 
 ### 💥 Problems:
+
+Eine Herausforderung könnte die Erstellung und Generierung realistischer Simulationen sein, die auf Beschreibungen, Körperkamera-Aufnahmen und Einsatzberichten basieren. Hier ist eine fortgeschrittene KI-Technologie erforderlich, um realistische Szenarien zu entwickeln. Ein weiteres Problem könnte in der Integration verschiedener Virtual-Reality-Ausrüstungen und -Technologien bestehen, um die Simulationen zugänglich und ansprechend zu gestalten. Auch die Datensicherheit und der Schutz der Privatsphäre sind kritische Aspekte, die bei der Implementierung der Lösung berücksichtigt werden müssen.
 
 ---
 
