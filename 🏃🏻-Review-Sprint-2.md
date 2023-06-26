@@ -100,3 +100,29 @@ You can find the story [here](https://github.com/orgs/polisim-uni-project/projec
 
 ### 💥 Problems:
 Polisim is just a fictional project and because of this fact it is very difficult to create realistic personas. Luckily we can trick ChatGPT of thinking it is an user of the Polisim software.
+
+---
+
+### Story 6 - Sketch the User Interface of the Polisim software:
+
+#### 👤 Assigned:
+Nils
+
+#### 🔗 Link:
+You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=29403997).
+
+#### 💡 Solution description:
+![be-1](https://github.com/polisim-uni-project/polisim-website/assets/115548089/3de2f08b-9f6a-41e7-a7dd-afe0c5a5b2b1)
+![be-2](https://github.com/polisim-uni-project/polisim-website/assets/115548089/002cde75-43a5-4af8-a35d-544f8250de0e)
+![be-3](https://github.com/polisim-uni-project/polisim-website/assets/115548089/cfd6e2e6-db91-46c2-8636-6bea8be1edfe)
+![be-5](https://github.com/polisim-uni-project/polisim-website/assets/115548089/a34f98ea-19e0-4b9b-854b-9cada429cd79)
+![be-6](https://github.com/polisim-uni-project/polisim-website/assets/115548089/9c4b36c7-12f4-4fb4-b003-31ae90bd14a9)
+![be-7](https://github.com/polisim-uni-project/polisim-website/assets/115548089/8434ea58-ae86-4249-bdb1-227dc4fe98c4)
+![be-8](https://github.com/polisim-uni-project/polisim-website/assets/115548089/887b8747-27f1-48c1-9666-4fbaa574ab70)
+![be-9](https://github.com/polisim-uni-project/polisim-website/assets/115548089/e452a2ca-8619-4812-b6cc-1cd86306ce45)
+![be-10](https://github.com/polisim-uni-project/polisim-website/assets/115548089/bed6bde8-3a16-4430-a321-139590f0d7a0)
+![be-11](https://github.com/polisim-uni-project/polisim-website/assets/115548089/8f4bc239-49ec-490a-ba3c-e9d3322b9542)
+
+
+### 💥 Problems:
+The thinking process is time consuming.
