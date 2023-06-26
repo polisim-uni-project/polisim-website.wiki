@@ -47,3 +47,28 @@ The dashboard has a "Bento"-like layout and consists of fifve main parts:
 
 ### 💥 Problems:
 Designing the dashboard was challenging since there a so many options of what to put into it. It is safe to say that we probably missed some important parts or that there was simply no room for them. Realisticly, there would be an entire frame just for plots since four a not enough. But for a demo and prototype it displays nicely how the dashboard should work.
+
+---
+
+### Story 3 - map out rough business structure of the polisim company:
+
+#### 👤 Assigned:
+Markus
+
+#### 🔗 Link:
+You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=29402333).
+
+#### 💡 Solution description:
+As part of our research for the required technology, to get a better picture, what the Polisim company will have to deliver and what we as a team want to focus on, I made a concept for the company and it's demands:
+
+![screenshot](https://github.com/polisim-uni-project/polisim-website/assets/68401216/4c2af576-f04b-4031-b9b9-3709b20d84b5)
+
+The company is divided into the following parts:
+1. Software.
+2. Service
+3. Hardware
+4. Marketing, CR & PR
+5. Accounting & Legal
+
+### 💥 Problems:
+The concrete demands for each company resort are probably not very accurate. We may also oversee some crucial parts or on the other hand overthink some parts of the company.
