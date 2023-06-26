@@ -85,3 +85,18 @@ You can find the story [here](https://github.com/orgs/polisim-uni-project/projec
 
 ### 💥 Problems:
 
+---
+
+### Story 5 - create personas for possible users:
+
+#### 👤 Assigned:
+Nils
+
+#### 🔗 Link:
+You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2?pane=issue&itemId=30572257).
+
+#### 💡 Solution description:
+![grafik](https://github.com/polisim-uni-project/polisim-website/assets/115548089/7c73bda7-6428-4a1f-8cd3-1e0d808cdb80)
+
+### 💥 Problems:
+Polisim is just a fictional project and because of this fact it is very difficult to create realistic personas. Luckily we can trick ChatGPT of thinking it is an user of the Polisim software.
