@@ -16,7 +16,7 @@ You can find the story [here](https://github.com/orgs/polisim-uni-project/projec
 
 #### 💡 Solution description:
 We've created UI prototypes which now had to be displayed on our website. For that we added a "Demo" section to the website which contains two images: On previewing our Polisim Software and on the Polisim Simulation Dashboard prototype along with links to a Figma space. Here is how it looks:
-![image](https://github.com/polisim-uni-project/polisim-website/assets/25230234/bff038a0-dd1c-4de5-b3cc-9357fabe3f11)
+![image](https://github.com/polisim-uni-project/polisim-website/assets/25230234/30b58637-39b4-4d64-b5fb-b992ebf8f857)
 
 
 #### :boom: Problems:
