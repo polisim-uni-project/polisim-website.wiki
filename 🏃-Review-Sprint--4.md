@@ -21,3 +21,20 @@ We've created UI prototypes which now had to be displayed on our website. For th
 
 #### :boom: Problems:
 Making this part responsive was a bit more tricky than it looks like. Also the "Demo" section interferes a little bit with the "Process" section because the latter has a "book a demo" button which doesn't make sense if right afterwards comes the "Demo" section. This will be dealt with in a new story or parts as the [build website with React and Three-JS](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=28922300) story.
+
+---
+
+### Story 2 - integrate isometric room video into website:
+
+#### 👤 Assigned:
+Theodor
+
+#### 🔗 Link:
+You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2?pane=issue&itemId=30558724).
+
+#### 💡 Solution description:
+After the isometric rooms were created and combined into a looping video it was ready to be implemented on the website. We integrated it into the "process" section of our website:
+![image](https://github.com/polisim-uni-project/polisim-website/assets/25230234/193bf920-7329-49c7-969f-73e2ca8eccc7)
+
+#### :boom: Problems:
+The integration into the website is far from flawless. This is mainly because the video is transparent which is handled differently in many browsers. More precisely, we used the .webm video format which turned out to have a black background on the Safari browser. Also, the video doesn't integrate seemlessly into the design, since it is visually quite different from the rest of the elements. Putting it where it is now was still the best looking solution.
