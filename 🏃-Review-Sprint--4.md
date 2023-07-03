@@ -55,6 +55,7 @@ You can find the story [here](https://github.com/orgs/polisim-uni-project/projec
 ![grafik](https://github.com/polisim-uni-project/polisim-website/assets/115548089/dc31260c-5e56-492d-833e-c8ac49f77a75)
 ![grafik](https://github.com/polisim-uni-project/polisim-website/assets/115548089/cb7091da-8f54-4c9c-8db9-a5957eb8351c)
 
+*the technology roadmap was created in collaboration with chatgpt
 
 ### 💥 Problems:
 
