@@ -41,7 +41,7 @@ The integration into the website is far from flawless. This is mainly because th
 
 ---
 
-### Story 3 - technology-roadmap:
+### Story 3 - technology roadmap for trainingssystem:
 
 ### 👤 Assigned:
 Nils
@@ -68,7 +68,7 @@ You can find the story [here](https://github.com/orgs/polisim-uni-project/projec
 
 ---
 
-### Story 4 - look and feel:
+### Story 4 - find better images for the UI:
 
 ### 👤 Assigned:
 Nils
