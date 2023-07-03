@@ -5,7 +5,7 @@ Markus
 23.05.2023 - 05.06.2023
 
 ## 🎟️ Stories:
-### Story 1 - "set up a GitHub organization and Kanban board":
+### Story 1 - set up a GitHub organization and Kanban board:
 
 #### 👤 Assigned:
 Theodor
@@ -34,7 +34,7 @@ Githubs *Project* feature seems perfect for our case. The only unsatisfaction is
 
 ---
 
-### Story 2 - "deploy website on Vercel":
+### Story 2 - deploy website on Vercel:
 
 #### 👤 Assigned:
 Theodor
@@ -56,7 +56,7 @@ We didn't encounter any deployment issues. The only thing we should consider is 
 
 ---
 
-### Story 3 - "Set up a new figma space for documenting results and progress":
+### Story 3 - Set up a new figma space for documenting results and progress:
 
 #### 👤 Assigned:
 Markus
@@ -72,7 +72,7 @@ Till now, not everything is planned out till the end, therefore I created anothe
 
 ---
 
-### Story 4 - "Create a rough timeplan for the projects 2. phase":
+### Story 4 - Create a rough timeplan for the projects 2. phase:
 
 #### 👤 Assigned:
 Markus
@@ -95,7 +95,7 @@ Not all required deliverables are written out in detail or specified as a story.
 
 ---
 
-### Story 5 - "Create overview use-case diagrams":
+### Story 5 - Create overview use-case diagrams:
 
 #### 👤 Assigned:
 Theodor
