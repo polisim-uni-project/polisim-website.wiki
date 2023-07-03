@@ -41,7 +41,7 @@ The integration into the website is far from flawless. This is mainly because th
 
 ---
 
-###Story 3 - technology-roadmap:
+### Story 3 - technology-roadmap:
 
 ### 👤 Assigned:
 Nils
