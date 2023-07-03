@@ -108,6 +108,10 @@ The technologies used to build the website are:
 3. Chakra UI as an UI framework
 
 Additionally, ChatGPT was used to help understand Three-JS and Chakra concepts and troubleshooting the code.
+Here is a picture of the landing/hero section:
+![image](https://github.com/polisim-uni-project/polisim-website/assets/25230234/c2f7a3ef-ab36-4adc-83f4-fca18d55b3e1)
+
+The website is available on https://polisim.vercel.app/ as long as necessary for demo purposes.
 
 ### 💥 Problems:
 The 3D head is a big asset which can take a few seconds to load. This could be repelling for potential customers, but for demos it is fine. This is omething that has to be taken care of in the future. Also, even though the website is responsive, making the head looking good on mobile was quite a challenge so we decided to show it only on a bigger veiwport. Another problem is the video of the 3D animation which was discussed in Story 2 above.
