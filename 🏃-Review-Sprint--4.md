@@ -43,17 +43,17 @@ The integration into the website is far from flawless. This is mainly because th
 
 ###Story 3 - technology-roadmap:
 
-###👤 Assigned:
+### 👤 Assigned:
 Nils
 
-###🔗 Link:
+### 🔗 Link:
 You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=31299381).
 
-###💡 Solution description:
+### 💡 Solution description:
 
 ![grafik](https://github.com/polisim-uni-project/polisim-website/assets/115548089/d9bcaf3f-0436-4e10-af9b-8f6eec4be342)
 
-###💥 Problems:
+### 💥 Problems:
 
 - Complex data acquisition: Acquiring hypothetical training data could pose a challenge as there may be difficulties in finding high-quality and representative data for specific scenarios.
 
