@@ -117,3 +117,20 @@ As you can see we used this opportunity to create a new repository called [polis
 As for now, we couldn't find a way to directly render PlantUML inside Githubs Markdown. Therefore everytime we change something in the code we have to recreate and export the diagram images. It's also hard to find the sweetspot between useful and too complex diagrams. But we think that they provide a good foundation and overview for our buissness map and technology roadmap which is yet to come.
 
 ---
+
+### Story 6 - Defining Stakeholder of Polisim:
+
+#### 👤 Assigned:
+Nils
+
+#### 🔗 Link:
+You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=32332594).
+
+#### 💡 Solution description:
+
+![grafik](https://github.com/polisim-uni-project/polisim-website/assets/115548089/1ab7f811-edca-4efb-82b8-175ac9ffa778)
+
+To find out who Polisim's potential customers are, a stakeholder map was created. Attention must be paid to who the direct stakeholders are and who the indirect stakeholders are. 
+
+#### 💥 Problems:
+It's not so easy to say who our customers might really be later on. you never know how the future will develop...
