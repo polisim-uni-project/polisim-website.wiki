@@ -70,7 +70,7 @@ Designing the dashboard was challenging since there are so many options of what 
 ### Story 3 - map out rough business structure of the polisim company:
 
 #### 👤 Assigned:
-Markus
+Markus, Nils
 
 #### 🔗 Link:
 You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=29402333).
