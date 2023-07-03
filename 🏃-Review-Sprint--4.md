@@ -55,7 +55,6 @@ You can find the story [here](https://github.com/orgs/polisim-uni-project/projec
 ![grafik](https://github.com/polisim-uni-project/polisim-website/assets/115548089/dc31260c-5e56-492d-833e-c8ac49f77a75)
 ![grafik](https://github.com/polisim-uni-project/polisim-website/assets/115548089/cb7091da-8f54-4c9c-8db9-a5957eb8351c)
 
-*the technology roadmap was created in collaboration with chatgpt
 
 ### 💥 Problems:
 
@@ -84,5 +83,33 @@ Since our focus is to train police officers better and as peacefully as possible
 ### 💥 Problems:
 
 It is a challenge to find acceptable images, as the best images come with a subscription. Also, you have to make sure that the images have a high resolution, otherwise they will be displayed pixelated in the software. Since images from real operations are not available to the public and are usually not eligible as placeholder images, the process of finding images takes a lot of time.
+
+---
+
+### Story 5 - build website with React and Three-JS:
+
+### 👤 Assigned:
+Theodor
+
+### 🔗 Link:
+You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=28922300).
+
+### 💡 Solution description:
+
+A big part of our MVP is a website displaying what our product does, how it works and showcasing prototypes. The website was in development since the first sprint and has been steadily worked on. It now is ready for the MVP demo.
+It consists of the following sections:
+1. the hero section, displaying our slogan and a catchy interactive 3D head that follows the mouse cursor
+2. a section, which displays the features, our vision and the process of our product along with an illustration and 3D animation to help understand it
+3. the prototype demo section, which showcases the Polisim sotware prototype and dashboard desgin with links to a public Figma space
+
+The technologies used to build the website are:
+1. ReactJS as a frontend framework
+2. Three-JS for the 3D head
+3. Chakra UI as an UI framework
+
+Additionally, ChatGPT was used to help understand Three-JS and Chakra concepts and troubleshooting the code.
+
+### 💥 Problems:
+The 3D head is a big asset which can take a few seconds to load. This could be repelling for potential customers, but for demos it is fine. This is omething that has to be taken care of in the future. Also, even though the website is responsive, making the head looking good on mobile was quite a challenge so we decided to show it only on a bigger veiwport. Another problem is the video of the 3D animation which was discussed in Story 2 above.
 
 ---
