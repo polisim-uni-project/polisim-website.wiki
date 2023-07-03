@@ -82,17 +82,3 @@ Since our focus is to train police officers better and as peacefully as possible
 It is a challenge to find acceptable images, as the best images come with a subscription. Also, you have to make sure that the images have a high resolution, otherwise they will be displayed pixelated in the software. Since images from real operations are not available to the public and are usually not eligible as placeholder images, the process of finding images takes a lot of time.
 
 ---
-
-### Story 4 - lfinding usecases for polisim:
-
-### 👤 Assigned:
-Nils
-
-### 🔗 Link:
-You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=31844639).
-
-### 💡 Solution description:
-
-Since our focus is to train police officers better and as peacefully as possible, existing images had to be replaced with more neutral images. Our software should not show any glorification of violence in the software as well as in the promoting phase, which is why only neutral images have to be used.
-
-### 💥 Problems:
