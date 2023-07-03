@@ -38,3 +38,29 @@ After the isometric rooms were created and combined into a looping video it was 
 
 #### :boom: Problems:
 The integration into the website is far from flawless. This is mainly because the video is transparent which is handled differently in many browsers. More precisely, we used the .webm video format which turned out to have a black background on the Safari browser. Also, the video doesn't integrate seemlessly into the design, since it is visually quite different from the rest of the elements. Putting it where it is now was still the best looking solution.
+
+---
+
+###Story 3 - technology-roadmap:
+
+###👤 Assigned:
+Nils
+
+###🔗 Link:
+You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=31299381).
+
+###💡 Solution description:
+
+![grafik](https://github.com/polisim-uni-project/polisim-website/assets/115548089/d9bcaf3f-0436-4e10-af9b-8f6eec4be342)
+
+###💥 Problems:
+
+- Complex data acquisition: Acquiring hypothetical training data could pose a challenge as there may be difficulties in finding high-quality and representative data for specific scenarios.
+
+- Selection of suitable AI models: Choosing the right generative AI models could be challenging as there is a variety of models available, and theoretical investigations and comparisons would be necessary to identify those that best meet the hypothetical requirements.
+
+- Interaction design and user experience: Developing a hypothetical user-friendly interface and intuitive interaction design requires careful planning to ensure that hypothetical users can effectively utilize the training system.
+
+- Performance and scalability issues: In a hypothetical environment, performance bottlenecks and scalability problems could theoretically occur, which would need to be identified and addressed through simulation-based testing and optimization to ensure system performance.
+
+---
