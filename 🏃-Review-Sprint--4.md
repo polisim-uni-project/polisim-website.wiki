@@ -118,3 +118,22 @@ The website is available on https://polisim.vercel.app/ as long as necessary for
 The 3D head is a big asset which can take a few seconds to load. This could be repelling for potential customers, but for demos it is fine. This is omething that has to be taken care of in the future. Also, even though the website is responsive, making the head looking good on mobile was quite a challenge so we decided to show it only on a bigger veiwport. Another problem is the video of the 3D animation which was discussed in Story 2 above.
 
 ---
+
+### Story 6 - build isometric rooms for MVP with blender:
+
+### 👤 Assigned:
+Markus
+
+### 🔗 Link:
+You can find the story [here](https://github.com/orgs/polisim-uni-project/projects/2/views/1?pane=issue&itemId=30558665).
+
+### 💡 Solution description:
+
+To better demonstrate the user journey, we settled on making a 3D Animation. Since I had prior knowledge in Blender, this was the weapon of choice. I modeled the 4 rooms an imported free 3d assets to the scene. Afterwards, I added Lights, a camera and the characters that needed to be animated. With that, the only thing to do was to import animations for the characters and rendering the scenes. To save rendering time, I made sure, that the animations were loopable, so I could chain them together in post.
+
+![image 74](https://github.com/polisim-uni-project/polisim-website/assets/68401216/ea184633-0d5d-4e73-8a4d-7d0867161cb4)
+
+### 💥 Problems:
+Rendering took pretty long so I had to have a good time strategy.
+
+---
