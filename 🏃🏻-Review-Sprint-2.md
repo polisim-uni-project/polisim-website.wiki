@@ -5,7 +5,7 @@ Theodor
 06.06.2023 - 13.06.2023
 
 ## 🎟️ Stories:
-### Story 1 - "Arrange a meeting with the professors to specify the usecases, that have to be modeled":
+### Story 1 - Arrange a meeting with the professors to specify the usecases, that have to be modeled:
 
 #### 👤 Assigned:
 Markus, Theodor, Linus
@@ -29,7 +29,7 @@ Also, we favor the first MVP idea but it's also the hardest and most difficult t
 
 ---
 
-### Story 2 - "design isometric rooms for MVP":
+### Story 2 - design isometric rooms for MVP:
 
 #### 👤 Assigned:
 Theodor
@@ -48,7 +48,7 @@ The "registration" and "wrap-up" room could be redundant because there is not mu
 
 ---
 
-### Story 3 - create activity diagram for simulation use case":
+### Story 3 - create activity diagram for simulation use case:
 
 #### 👤 Assigned:
 Markus
