@@ -2,7 +2,7 @@
 Theodor
 
 ## ⏰ Time intervall:
-06.06.2023 - 20.06.2023
+06.06.2023 - 19.06.2023
 
 ## 🎟️ Stories:
 ### Story 1 - Arrange a meeting with the professors to specify the usecases, that have to be modeled:
